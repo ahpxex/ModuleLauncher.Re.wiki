@@ -1,7 +1,7 @@
 + Authenticators 验证器
   + [ExternalAuthenticator](https://github.com/AHpxChina/ModuleLauncher.Re/wiki/ExternalAuthenticator)
   + [MicrosoftAuthenticator](https://github.com/AHpxChina/ModuleLauncher.Re/wiki/MicrosoftAuthenticator)
-  + **OfflineAuthenticato**
+  + [**OfflineAuthenticator**](https://github.com/AHpxChina/ModuleLauncher.Re/wiki/OfflineAuthenticator)
   + YggdrasilAuthenticator
 + Downloaders
   + Downloader
