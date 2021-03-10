@@ -1,10 +1,21 @@
 + Authenticators 验证器
-  + [ExternalAuthenticator](https://github.com/AHpxChina/ModuleLauncher.Re/wiki/ExternalAuthenticator)
+  + ExternalAuthenticator
   + MicrosoftAuthenticator
   + **OfflineAuthenticato**
   + YggdrasilAuthenticator
 + Downloaders
   + Downloader
++ Data
+  + Authentications
+    + AuthenticateResult
+    + ExternalAuthenticateMeta
+  + Downloaders
+    + DownloadSource
+    + MinecraftItem
+  + Locators
+    + Asset
+    + Library
+    + Minecraft
 + Launcher
   + Launcher
 + Locators
