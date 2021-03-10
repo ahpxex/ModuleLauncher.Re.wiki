@@ -35,3 +35,4 @@ launcher.JavaPath = @"C:\Program Files\Java\jre1.8.0_281\bin\javaw.exe";
 launcher.Launch("1.16.5");
 ```
 
+就可以启动Minecraft啦！
